@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body{
+    background-color: white;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+.resume-container{
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.resume-header {
+    color: rgb(35, 42, 145);
+    margin-bottom: 8px;
+}
+
+.resume-header h1{
+    color: #324b64;
+    margin-bottom: 8px;
+}
+
+.contact-details{
+    margin-top: 10px;
+    font-size: 0.95em;
+    color: rgb(109, 109, 109);
+}
+
+.section{
+    margin-bottom: 25px;
+}
+
+.section h2{
+    color: rgb(3, 3, 180);
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+}
+
+.entry h3{
+    color: #324b64;
+}
+
+ul{
+    padding-left: 22px;
+    color: #3b3737;
+}
